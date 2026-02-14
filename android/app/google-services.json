@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190833736616",
+    "project_id": "fir-project-ff1c4",
+    "storage_bucket": "fir-project-ff1c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190833736616:android:60d17968bc4678f082bb9d",
+        "android_client_info": {
+          "package_name": "com.example.scube_task_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7dPVqZJKMzw6P2FvEqzScXwDwMlNKy4A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
